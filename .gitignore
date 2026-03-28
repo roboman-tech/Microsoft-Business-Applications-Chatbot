@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Microsoft-BA-Chatbot local data & frontend build
+/data/
+frontend/node_modules/
+frontend/dist/
+
+backend/.mvenv

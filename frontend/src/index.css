@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    min-height: 100vh;
+    @apply bg-zinc-950 text-zinc-100 antialiased;
+  }
+}
+
+@layer components {
+  /* Assistant answer: readable, calm contrast on dark */
+  .answer-body {
+    @apply text-[15px] sm:text-base font-normal leading-[1.7] tracking-[0.01em] text-zinc-100/95 whitespace-pre-wrap;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+  .answer-body::selection {
+    @apply bg-violet-500/35 text-white;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(63 63 70) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-zinc-600 hover:bg-zinc-500;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+}
